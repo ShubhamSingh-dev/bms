@@ -2,7 +2,10 @@
   "extends": "@repo/typescript-config/base.json",
   "compilerOptions": {
     "rootDir": ".",
-    "outDir": "./dist"
+    "outDir": "./dist",
+    "module": "CommonJS",
+    "moduleResolution": "Node"
   },
-  "include": ["src", "generated"]
+  "include": ["src", "generated"],
+  "exclude": ["node_modules", "dist"]
 }

@@ -1,16 +1,20 @@
 {
   "name": "@repo/db",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "type": "commonjs",
+  "main": "./dist/src/index.js",
   "scripts": {
+    "build": "tsc -b",
     "db:generate": "prisma generate",
     "db:migrate": "prisma migrate dev",
     "db:deploy": "prisma migrate deploy"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "exports": {
+    ".": {
+      "default": "./dist/src/index.js",
+      "types": "./dist/src/index.d.ts"
+    }
+  },
   "devDependencies": {
     "prisma": "^7.5.0",
     "@repo/typescript-config": "workspace:*"
@@ -21,8 +25,5 @@
     "@repo/typescript-config": "workspace:*",
     "dotenv": "^17.3.1",
     "pg": "^8.20.0"
-  },
-  "exports": {
-    "./client": "./src/index.ts"
   }
 }
