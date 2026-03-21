@@ -1,4 +1,3 @@
-import "dotenv/config";
 import { WebSocketServer } from "ws";
 import { prisma } from "@repo/db";
 

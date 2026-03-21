@@ -3,27 +3,24 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "exports": {
-    ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js",
-      "require": "./dist/index.js"
-    }
-  },
   "scripts": {
-    "generate": "prisma generate",
-    "build": "prisma generate && tsc"
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev",
+    "db:deploy": "prisma migrate deploy"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
+  "devDependencies": {
+    "prisma": "^7.5.0",
+    "@repo/typescript-config": "workspace:*"
+  },
   "dependencies": {
     "@prisma/adapter-pg": "^7.5.0",
     "@prisma/client": "^7.5.0",
     "@repo/typescript-config": "workspace:*",
     "dotenv": "^17.3.1",
-    "pg": "^8.20.0",
-    "prisma": "^7.5.0"
+    "pg": "^8.20.0"
   }
 }
