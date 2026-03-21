@@ -1,5 +1,5 @@
 import express from "express";
-import { prisma } from "@repo/db";
+import { prisma } from "@repo/db/client";
 
 const app = express();
 app.use(express.json());

@@ -11,7 +11,6 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "module",
   "devDependencies": {
     "prisma": "^7.5.0",
     "@repo/typescript-config": "workspace:*"
@@ -22,5 +21,8 @@
     "@repo/typescript-config": "workspace:*",
     "dotenv": "^17.3.1",
     "pg": "^8.20.0"
+  },
+  "exports": {
+    "./client": "./src/index.ts"
   }
 }

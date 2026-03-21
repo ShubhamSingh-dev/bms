@@ -1,5 +1,5 @@
 import { WebSocketServer } from "ws";
-import { prisma } from "@repo/db";
+import { prisma } from "@repo/db/client";
 
 const server = new WebSocketServer({
   port: 5001,
